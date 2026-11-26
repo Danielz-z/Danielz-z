@@ -22,7 +22,7 @@ EEG & Multimodal Sensing → State Modeling → Decision → Robot Action
 
 I’m an MEng student in Artificial Intelligence at UCLA, expecting to graduate in December 2027, with a computer science degree from Beijing Jiaotong University. I’m interested in embodied AI and robot learning, particularly how perception and learning methods connect to real systems.
 
-My earlier work focused on EEG-based intention and emotion recognition, including model training, evaluation, and connecting predictions to a vehicle-control interface. During my internship at EBkernel, I worked on robot integrations involving EEG task events, facial expressions, and EMG gestures, as well as π0.5/OpenPI training and deployment on ALOHA. In my current internship at Philo Homes, I work on 3D reconstruction from residential videos, adapting research code, converting camera and scene data, and checking outputs.
+My earlier work focused on EEG-based intention and emotion recognition, including model training, evaluation, and connecting predictions to a vehicle-control interface. During my internship at EBkernel, I worked on robot integrations involving EEG task events, facial expressions, and EMG gestures, as well as π0.5/OpenPI training and deployment on ALOHA. During my internship at Philo Homes, I worked on 3D reconstruction from residential videos, adapting research code, converting camera and scene data, and checking outputs.
 
 Alongside this, I build web applications, backend services, and database projects. These give me experience with APIs, data storage, and deployment. Together, these projects have broadened my experience beyond model training to the data and software surrounding it—a foundation I want to build on in robot learning.
 
